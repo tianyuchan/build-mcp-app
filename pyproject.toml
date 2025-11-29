@@ -1,0 +1,20 @@
+[project]
+name = "build-mcp-app"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "arxiv>=2.3.1",
+    "dotenv>=0.9.9",
+    "mcp>=1.22.0",
+    "nest-asyncio>=1.6.0",
+    "openai>=2.8.1",
+    "python-dotenv>=1.2.1",
+]
+
+[tool.uv.workspace]
+members = [
+    "notebooks/mcp_project",
+    "notebooks/mcp_server",
+]

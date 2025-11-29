@@ -1,0 +1,23 @@
+
+{
+    "mcpServers": {
+
+        "filesystem": {
+            "command": "npx",
+            "args": [
+                "-y",
+                "@modelcontextprotocol/server-filesystem",
+                "."
+            ]
+        },
+
+        "research": {
+            "url": "https://mcp-server-ygwg.onrender.com/mcp"
+        },
+
+        "fetch": {
+            "command": "uvx",
+            "args": ["mcp-server-fetch"]
+        }
+    }
+}
